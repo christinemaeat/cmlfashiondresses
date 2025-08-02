@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Boutique - Discover Our Dress Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .funnel-step {
+            transition: all 0.3s ease;
+        }
+        .funnel-step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .faq-item {
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .faq-header {
+            cursor: pointer;
+            padding: 18px;
+            background-color: #f8f8f8;
+            transition: background-color 0.3s;
+        }
+        .faq-header:hover {
+            background-color: #f0f0f0;
+        }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background-color: white;
+        }
+        .faq-content-inner {
+            padding: 18px;
+        }
+        .faq-item.active .faq-content {
+            max-height: 500px;
+        }
+        .hero-image-overlay {
+            background: rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Hero Section -->
+    <section class="relative h-96 md:h-screen max-h-[800px] w-full">
+        <div class="absolute inset-0 hero-image-overlay z-10"></div>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3d1e6f2e-eceb-4469-b1f0-5d42f9b29ced.png" alt="Elegantly dressed woman in a summer floral dress spinning in a sunlit garden" class="w-full h-full object-cover">
+        <div class="absolute inset-0 flex items-center justify-center z-20 text-center px-4">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Find Your Perfect Dress</h1>
+                <p class="text-xl md:text-2xl text-white mb-8">Discover our handpicked collection of elegant dresses for every occasion</p>
+                <button class="bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-all transform hover:scale-105">
+                    SHOP NOW
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funnel Steps -->
+    <section class="py-16 px-4 md:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Find Your Perfect Dress in 3 Easy Steps</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="funnel-step bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="rounded-full bg-pink-100 w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-pink-600 text-2xl font-bold">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Browse Our Collection</h3>
+                    <p class="text-gray-600">Explore our carefully curated selection of dresses for all occasions, from casual daywear to elegant evening gowns.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="funnel-step bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="rounded-full bg-pink-100 w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-pink-600 text-2xl font-bold">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Find Your Perfect Fit</h3>
+                    <p class="text-gray-600">Use our virtual fitting tool or detailed size guide to ensure you get the perfect size every time.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="funnel-step bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="rounded-full bg-pink-100 w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-pink-600 text-2xl font-bold">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Checkout With Ease</h3>
+                    <p class="text-gray-600">Enjoy secure checkout with multiple payment options and fast, reliable shipping to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dresses -->
+    <section class="py-16 bg-pink-50 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Our Featured Collections</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dress 1 -->
+                <div class="group overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow bg-white">
+                    <div class="relative overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/75cb53de-9acc-40fa-90ac-b060e975f278.png" alt="Elegant A-line evening dress in emerald green with delicate beading and flowing chiffon layers" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <span class="text-white text-lg font-semibold">Evening Elegance Collection</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Emerald Enchantment Gown</h3>
+                        <p class="text-gray-600 mb-4">Perfect for formal events and special occasions with its flowing silhouette</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$149.99</span>
+                            <button class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-full text-sm">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dress 2 -->
+                <div class="group overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow bg-white">
+                    <div class="relative overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1fd59bcf-d928-4d63-9cdc-2b75c4efb669.png" alt="Casual summer dress with blue floral pattern, smocked bodice, and puff sleeves perfect for daytime outings" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <span class="text-white text-lg font-semibold">Summer Breeze Collection</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Floral Daydream Dress</h3>
+                        <p class="text-gray-600 mb-4">Lightweight and comfortable for warm days with beautiful floral patterns</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$79.99</span>
+                            <button class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-full text-sm">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dress 3 -->
+                <div class="group overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow bg-white">
+                    <div class="relative overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7ddb0f81-2e37-4c89-ae2c-7d41b4fae40d.png" alt="Chic little black dress with off-shoulder neckline and delicate lace details for cocktail parties" class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <span class="text-white text-lg font-semibold">Classic Chic Collection</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Timeless Black Dress</h3>
+                        <p class="text-gray-600 mb-4">The perfect LBD that every wardrobe needs, versatile for any occasion</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$99.99</span>
+                            <button class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-full text-sm">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="bg-black hover:bg-gray-800 text-white font-bold py-3 px-8 rounded-full text-lg transition-all transform hover:scale-105">
+                    VIEW FULL COLLECTION
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="py-16 bg-gradient-to-r from-pink-500 to-purple-600 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Limited Time Offer!</h2>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Subscribe to our newsletter and get <span class="font-bold">15% off</span> your first order plus early access to new collections.</p>
+            
+            <div class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-l-full focus:outline-none text-black">
+                <button class="bg-black hover:bg-gray-900 px-6 py-3 rounded-r-full font-bold transition-colors">
+                    SUBSCRIBE
+                </button>
+            </div>
+            
+            <p class="text-sm mt-4 opacity-80">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            
+            <div class="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <div class="faq-header" onclick="toggleFAQ(this)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold">What is your return policy?</h3>
+                            <i class="fas fa-chevron-down transition-transform"></i>
+                        </div>
+                    </div>
+                    <div class="faq-content">
+                        <div class="faq-content-inner">
+                            <p>We offer a 30-day return policy for unworn, unwashed items with original tags attached. Returns are free of charge within the continental US. Please note that final sale items marked as such cannot be returned.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <div class="faq-header" onclick="toggleFAQ(this)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold">How do I know what size to order?</h3>
+                            <i class="fas fa-chevron-down transition-transform"></i>
+                        </div>
+                    </div>
+                    <div class="faq-content">
+                        <div class="faq-content-inner">
+                            <p>We provide detailed size charts for each dress with measurements in inches and centimeters. For the best fit, measure your bust, waist, and hips and compare them to our size chart. If you're between sizes or unsure, our customer service team is happy to help you choose the right size.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <div class="faq-header" onclick="toggleFAQ(this)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold">How long does shipping usually take?</h3>
+                            <i class="fas fa-chevron-down transition-transform"></i>
+                        </div>
+                    </div>
+                    <div class="faq-content">
+                        <div class="faq-content-inner">
+                            <p>Standard shipping within the US typically takes 3-5 business days. We also offer expedited shipping options at checkout. International shipping times vary by destination but usually take 7-14 business days. You'll receive a tracking number as soon as your order ships.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <div class="faq-header" onclick="toggleFAQ(this)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold">Do you offer alterations or custom sizing?</h3>
+                            <i class="fas fa-chevron-down transition-transform"></i>
+                        </div>
+                    </div>
+                    <div class="faq-content">
+                        <div class="faq-content-inner">
+                            <p>Yes! We offer custom sizing for many of our dresses for an additional fee. For standard sizes, we also partner with local tailors in many major cities who can provide alterations at discounted rates for our customers. Contact our customer service for details about customization options.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <div class="faq-header" onclick="toggleFAQ(this)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold">What materials are your dresses made from?</h3>
+                            <i class="fas fa-chevron-down transition-transform"></i>
+                        </div>
+                    </div>
+                    <div class="faq-content">
+                        <div class="faq-content-inner">
+                            <p>We use a variety of high-quality materials including silk, chiffon, lace, cotton, and polyester blends. Each product listing includes material details and care instructions. We prioritize sustainable and breathable fabrics that are both comfortable and durable for long-term wear.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 md:px-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4">Elegance Boutique</h3>
+                <p>Where every woman finds her perfect dress for every occasion - from casual daywear to elegant evening gowns.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Shop</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">New Arrivals</a></li>
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Best Sellers</a></li>
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Sale</a></li>
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Occasion Wear</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Customer Service</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Shipping Info</a></li>
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Returns & Exchanges</a></li>
+                    <li><a href="#" class="hover:text-pink-400 transition-colors">Size Guide</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Connect With Us</h4>
+                <div class="flex space-x-4 mb-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-600 transition-colors">
+                        <i class="fab fa-pinterest-p"></i>
+                    </a>
+                </div>
+                <p>Subscribe for exclusive offers and style tips</p>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-gray-700 text-center text-gray-400 text-sm">
+            <p>© 2023 Elegance Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Function
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            faqItem.classList.toggle('active');
+            
+            const icon = element.querySelector('i');
+            icon.classList.toggle('fa-chevron-down');
+            icon.classList.toggle('fa-chevron-up');
+        }
+
+        // Initialize with first FAQ open
+        document.addEventListener('DOMContentLoaded', function() {
+            const firstFAQ = document.querySelector('.faq-item');
+            if (firstFAQ) {
+                firstFAQ.classList.add('active');
+                const firstIcon = firstFAQ.querySelector('i');
+                firstIcon.classList.remove('fa-chevron-down');
+                firstIcon.classList.add('fa-chevron-up');
+            }
+        });
+    </script>
+</body>
+</html>
+
